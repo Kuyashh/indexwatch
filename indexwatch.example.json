@@ -1,0 +1,12 @@
+{
+  "sites": [
+    {
+      "name": "example",
+      "host": "example.com",
+      "indexnow_key": "replace-with-your-indexnow-key"
+    }
+  ],
+  "apps": [
+    { "name": "example-app", "package": "com.example.app", "languages": ["en"] }
+  ]
+}
