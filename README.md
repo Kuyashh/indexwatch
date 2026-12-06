@@ -95,6 +95,11 @@ submitted. The key file must be served at `https://<host>/<key>.txt`.
 python3 -m unittest discover -s tests
 ```
 
+## Who made it
+
+Built by [AskarTech](https://askartech.net), a small software studio in Denizli,
+Turkey, to keep its own and its clients' sites indexed.
+
 ## License
 
 MIT
